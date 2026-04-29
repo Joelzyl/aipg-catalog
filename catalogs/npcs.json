@@ -1,0 +1,391 @@
+{
+  "catalog_version": 1,
+  "kind": "npc",
+  "styles": [
+    {
+      "id": "person",
+      "archetype": "humanoid",
+      "description": "Generic R15 humanoid character. Default for 'person', 'human', 'character', 'NPC' without further qualifier.",
+      "asset_id": "",
+      "asset_source": "humanoid_description",
+      "default_sub_model": "default",
+      "variants": {
+        "default": "",
+        "boy": "rbxassetid://0",
+        "girl": "rbxassetid://0"
+      },
+      "scale_bounds": [0.5, 2.0],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": ["hair", "outfit", "skin_tone", "face", "eye_color"],
+        "behaviors": [
+          "ambient",
+          "passive",
+          "wander",
+          "patrol",
+          "guard",
+          "follow",
+          "shopkeeper",
+          "hostile"
+        ],
+        "equipment_slots": ["right_hand", "left_hand", "back", "head"],
+        "stats": ["health", "max_health", "walk_speed", "jump_power"]
+      },
+      "default_animations": {
+        "idle": "rbxassetid://507766666",
+        "walk": "rbxassetid://507777826",
+        "run": "rbxassetid://507767714",
+        "jump": "rbxassetid://507765000"
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false,
+      "license_note": "Roblox-owned default R15 rig + Roblox-owned avatar bundles"
+    },
+    {
+      "id": "soldier",
+      "archetype": "humanoid",
+      "description": "Generic soldier humanoid from Roblox NPC Kit. Sci-fi or military styling.",
+      "asset_id": "rbxassetid://3924234975",
+      "asset_source": "insert_service",
+      "default_sub_model": "Soldier",
+      "variants": {
+        "default": "Soldier"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": ["skin_tone"],
+        "behaviors": ["ambient", "wander", "patrol", "guard", "follow", "hostile"],
+        "equipment_slots": ["right_hand", "left_hand", "back", "head"],
+        "stats": ["health", "max_health", "walk_speed", "jump_power"]
+      },
+      "default_animations": {
+        "idle": "rbxassetid://507766666",
+        "walk": "rbxassetid://507777826",
+        "run": "rbxassetid://507767714"
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false,
+      "license_note": "Roblox-owned NPC Kit asset"
+    },
+    {
+      "id": "wolf",
+      "archetype": "animal",
+      "description": "Quadruped wolf. Use for 'wolf', 'dog' (large), or generic predator quadruped.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Wolf",
+      "variants": {
+        "gray": "Wolf_Gray",
+        "white": "Wolf_White",
+        "black": "Wolf_Black"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "follow", "hostile"],
+        "equipment_slots": ["mouth"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID before launch (see CURATED_INSERTION_CONTENT_SOURCING.md)"
+    },
+    {
+      "id": "deer",
+      "archetype": "animal",
+      "description": "Peaceful quadruped grazer. Use for 'deer', 'doe', 'antelope'.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Deer",
+      "variants": {
+        "default": "Deer"
+      },
+      "scale_bounds": [0.7, 1.3],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "passive", "follow"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "bear",
+      "archetype": "animal",
+      "description": "Large quadruped bear. Use for 'bear', 'grizzly'.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Bear",
+      "variants": {
+        "brown": "Bear_Brown",
+        "black": "Bear_Black",
+        "polar": "Bear_Polar"
+      },
+      "scale_bounds": [0.8, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "hostile"],
+        "equipment_slots": ["mouth"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "humanoid_robot",
+      "archetype": "robot",
+      "description": "Sci-fi humanoid robot from Roblox NPC Kit (NP-C 9000).",
+      "asset_id": "rbxassetid://3924229481",
+      "asset_source": "insert_service",
+      "default_sub_model": "NP-C 9000",
+      "variants": {
+        "default": "NP-C 9000"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "guard", "follow", "shopkeeper", "hostile"],
+        "equipment_slots": ["right_hand", "left_hand", "back", "head"],
+        "stats": ["health", "max_health", "walk_speed", "jump_power"]
+      },
+      "default_animations": {
+        "idle": "rbxassetid://507766666",
+        "walk": "rbxassetid://507777826",
+        "run": "rbxassetid://507767714"
+      },
+      "recolor_buckets_via_tags": false,
+      "accent_material": "Neon",
+      "deprecated": false,
+      "license_note": "Roblox-owned NPC Kit asset"
+    },
+    {
+      "id": "drone",
+      "archetype": "robot",
+      "description": "Floating drone-style robot from Roblox NPC Kit (RO-01). Hovers via thrusters; not bipedal.",
+      "asset_id": "rbxassetid://3924232032",
+      "asset_source": "insert_service",
+      "default_sub_model": "RO-01",
+      "variants": {
+        "default": "RO-01"
+      },
+      "scale_bounds": [0.6, 1.4],
+      "supported_customizations": {
+        "colors": ["primary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "follow", "hostile"],
+        "equipment_slots": ["claw"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": false,
+      "accent_material": "Neon",
+      "deprecated": false,
+      "license_note": "Roblox-owned NPC Kit asset"
+    },
+    {
+      "id": "mech",
+      "archetype": "robot",
+      "description": "Large mech-style humanoid robot.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Mech",
+      "variants": {
+        "default": "Mech"
+      },
+      "scale_bounds": [0.8, 1.8],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "patrol", "guard", "hostile"],
+        "equipment_slots": ["right_hand", "back"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "accent_material": "Neon",
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "zombie",
+      "archetype": "monster",
+      "description": "Drooling zombie from Roblox NPC Kit. Slow, hostile, attacks players.",
+      "asset_id": "rbxassetid://3924238625",
+      "asset_source": "insert_service",
+      "default_sub_model": "Drooling Zombie (Rthro)",
+      "variants": {
+        "default": "Drooling Zombie (Rthro)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "secondary"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "hostile"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": false,
+      "deprecated": false,
+      "license_note": "Roblox-owned NPC Kit asset"
+    },
+    {
+      "id": "skeleton",
+      "archetype": "monster",
+      "description": "Skeletal humanoid undead.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Skeleton",
+      "variants": {
+        "default": "Skeleton",
+        "warrior": "Skeleton_Warrior"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "guard", "hostile"],
+        "equipment_slots": ["right_hand", "left_hand", "head"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {
+        "idle": "rbxassetid://507766666",
+        "walk": "rbxassetid://507777826"
+      },
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "slime",
+      "archetype": "monster",
+      "description": "Blob/slime creature. No legs, deformable body.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Slime",
+      "variants": {
+        "green": "Slime_Green",
+        "blue": "Slime_Blue",
+        "red": "Slime_Red"
+      },
+      "scale_bounds": [0.5, 2.0],
+      "supported_customizations": {
+        "colors": ["primary"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "follow"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "demon",
+      "archetype": "monster",
+      "description": "Demonic humanoid with horns. Fantasy hostile.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Demon",
+      "variants": {
+        "default": "Demon"
+      },
+      "scale_bounds": [0.8, 1.6],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "patrol", "guard", "hostile"],
+        "equipment_slots": ["right_hand", "back"],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "dragon",
+      "archetype": "creature",
+      "description": "Fantasy dragon with wings, four legs, breath weapon.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Dragon",
+      "variants": {
+        "red": "Dragon_Red",
+        "green": "Dragon_Green",
+        "black": "Dragon_Black",
+        "white": "Dragon_White"
+      },
+      "scale_bounds": [0.6, 2.0],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "patrol", "hostile"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "fairy",
+      "archetype": "creature",
+      "description": "Small flying fairy creature with wings.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Fairy",
+      "variants": {
+        "default": "Fairy"
+      },
+      "scale_bounds": [0.5, 1.2],
+      "supported_customizations": {
+        "colors": ["primary", "secondary", "accent"],
+        "appearance": ["hair", "outfit"],
+        "behaviors": ["ambient", "wander", "follow", "shopkeeper"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health", "walk_speed"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "ghost",
+      "archetype": "creature",
+      "description": "Translucent floating ghost. Semi-transparent body.",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_sub_model": "Ghost",
+      "variants": {
+        "default": "Ghost"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary"],
+        "appearance": [],
+        "behaviors": ["ambient", "wander", "follow", "hostile"],
+        "equipment_slots": [],
+        "stats": ["health", "max_health"]
+      },
+      "default_animations": {},
+      "recolor_buckets_via_tags": true,
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    }
+  ]
+}

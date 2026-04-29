@@ -1,0 +1,122 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "sword_classic",
+      "description": "Roblox Linked Sword \u2014 the original community classic. One-handed melee.",
+      "type": "tool",
+      "asset_id": "rbxassetid://47433",
+      "asset_source": "insert_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "medium",
+      "archetype_compat": ["humanoid", "robot", "monster"],
+      "deprecated": false,
+      "license_note": "Roblox-owned; the Linked Sword has been free-to-insert since 2007. Loadable via game:GetObjects in plugin context."
+    },
+    {
+      "id": "sword_pack_red",
+      "description": "Red variant from the colored sword pack.",
+      "type": "tool",
+      "asset_id": "rbxassetid://153642405",
+      "asset_source": "insert_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "medium",
+      "archetype_compat": ["humanoid", "robot", "monster"],
+      "deprecated": false,
+      "license_note": "Roblox-owned classic sword pack"
+    },
+    {
+      "id": "axe_basic",
+      "description": "Generic battle axe (two-handed melee, used one-handed by NPCs).",
+      "type": "tool",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "heavy",
+      "archetype_compat": ["humanoid", "monster"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "bow_basic",
+      "description": "Wooden bow (ranged).",
+      "type": "tool",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "light",
+      "archetype_compat": ["humanoid", "creature"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "staff_basic",
+      "description": "Magic staff (caster weapon).",
+      "type": "tool",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "light",
+      "archetype_compat": ["humanoid", "creature"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "blaster_basic",
+      "description": "Sci-fi blaster pistol.",
+      "type": "tool",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "right_hand",
+      "scale_offset": 1.0,
+      "weight_class": "light",
+      "archetype_compat": ["humanoid", "robot"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "shield_basic",
+      "description": "Round shield, worn on back when not held.",
+      "type": "accessory",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "back",
+      "scale_offset": 1.0,
+      "weight_class": "medium",
+      "archetype_compat": ["humanoid", "monster"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "crown_royal",
+      "description": "Royal crown, head accessory.",
+      "type": "accessory",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "head",
+      "scale_offset": 1.0,
+      "weight_class": "light",
+      "archetype_compat": ["humanoid", "monster", "creature"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    },
+    {
+      "id": "helmet_combat",
+      "description": "Combat helmet.",
+      "type": "accessory",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "attachment_point": "head",
+      "scale_offset": 1.0,
+      "weight_class": "light",
+      "archetype_compat": ["humanoid", "robot"],
+      "deprecated": true,
+      "license_note": "PLACEHOLDER - replace with verified community pack ID"
+    }
+  ]
+}

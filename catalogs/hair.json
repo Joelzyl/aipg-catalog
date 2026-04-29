@@ -1,0 +1,125 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "short_brown",
+      "description": "Short brown hair, gender-neutral.",
+      "color_family": "brown",
+      "length": "short",
+      "asset_id": "rbxassetid://139538626068128",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Find the Fun, free. Auto-seeded."
+    },
+    {
+      "id": "short_blonde",
+      "description": "Short blonde hair, gender-neutral.",
+      "color_family": "blonde",
+      "length": "short",
+      "asset_id": "rbxassetid://132270791472589",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — gyansu (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "short_black",
+      "description": "Short black hair, gender-neutral.",
+      "color_family": "black",
+      "length": "short",
+      "asset_id": "rbxassetid://15148712873",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — hu2an (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "long_brown",
+      "description": "Long brown hair.",
+      "color_family": "brown",
+      "length": "long",
+      "asset_id": "rbxassetid://10154313766",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — auroriies (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "long_blonde",
+      "description": "Long blonde hair.",
+      "color_family": "blonde",
+      "length": "long",
+      "asset_id": "rbxassetid://13316870023",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — auroriies (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "long_black",
+      "description": "Long black hair.",
+      "color_family": "black",
+      "length": "long",
+      "asset_id": "rbxassetid://12980340071",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — BiaGameerzinha (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "messy_red",
+      "description": "Messy red anime bob hairstyle.",
+      "color_family": "red",
+      "length": "short",
+      "asset_id": "rbxassetid://112051645858737",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Rektway (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "messy_brown",
+      "description": "Messy/spiky brown hair.",
+      "color_family": "brown",
+      "length": "short",
+      "asset_id": "rbxassetid://107478827688401",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — PrimePerfection (verified), free. Auto-seeded."
+    },
+    {
+      "id": "ponytail_brown",
+      "description": "Brown hair tied back in a ponytail.",
+      "color_family": "brown",
+      "length": "long",
+      "asset_id": "rbxassetid://95400605745874",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Hair Haven (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "ponytail_blonde",
+      "description": "Blonde hair tied back in a ponytail.",
+      "color_family": "blonde",
+      "length": "long",
+      "asset_id": "rbxassetid://96517093696788",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Hair Haven (verified), 60R$. Auto-seeded."
+    },
+    {
+      "id": "pixie_blonde",
+      "description": "Pixie-cut blonde hair.",
+      "color_family": "blonde",
+      "length": "short",
+      "asset_id": "rbxassetid://5028974534",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — EvilArtist (verified), 70R$. Auto-seeded."
+    },
+    {
+      "id": "mohawk_red",
+      "description": "Red mohawk, punk-style.",
+      "color_family": "red",
+      "length": "short",
+      "asset_id": "rbxassetid://116573428662887",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — DollHouse Co. (verified), 75R$. Auto-seeded."
+    }
+  ]
+}

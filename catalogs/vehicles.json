@@ -1,0 +1,206 @@
+{
+  "catalog_version": 1,
+  "kind": "vehicle",
+  "styles": [
+    {
+      "id": "sedan",
+      "description": "Standard 4-door sedan, mid-tier vehicle",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Sedan (red)",
+      "variants": {
+        "red": "Sedan (red)",
+        "orange": "Sedan (orange)",
+        "black": "Sedan (black)",
+        "white": "Sedan (white)",
+        "aqua": "Sedan (aqua)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "sports",
+      "description": "Two-door sports coupe, fast and agile",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Sports Car (red)",
+      "variants": {
+        "red": "Sports Car (red)",
+        "white": "Sports Car (white)",
+        "blue": "Sports Car (blue)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "supercar",
+      "description": "High-performance supercar, premium tier",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Supercar (yellow)",
+      "variants": {
+        "green": "Supercar (green)",
+        "yellow": "Supercar (yellow)",
+        "blue": "Supercar (blue)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "suv",
+      "description": "Sport utility vehicle, large body, family-friendly",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "SUV (black)",
+      "variants": {
+        "black": "SUV (black)",
+        "white": "SUV (white)",
+        "blue": "SUV (blue)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "pickup",
+      "description": "Pickup truck with open cargo bed",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Pickup Truck (bronze)",
+      "variants": {
+        "bronze": "Pickup Truck (bronze)",
+        "blue": "Pickup Truck (blue)",
+        "white": "Pickup Truck (white)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor", "TailGate"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "van",
+      "description": "Cargo or passenger van, boxy body",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Van (white)",
+      "variants": {
+        "pro": "Van (pro)",
+        "white": "Van (white)",
+        "1970": "Van (1970)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor", "BackPanel"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "dune",
+      "description": "Open-frame dune buggy for off-road",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Dune Buggy (orange)",
+      "variants": {
+        "blue": "Dune Buggy (blue)",
+        "orange": "Dune Buggy (orange)",
+        "beige": "Dune Buggy (beige)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "horn_enabled"],
+        "decal_anchors": []
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "utility",
+      "description": "Light utility vehicle (military/golf-cart styling)",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Light Utility Vehicle (black)",
+      "variants": {
+        "pink": "Light Utility Vehicle (pink)",
+        "camo_green": "Light Utility Vehicle (green camo)",
+        "camo_white": "Light Utility Vehicle (white camo)",
+        "black": "Light Utility Vehicle (black)"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "horn_enabled"],
+        "decal_anchors": ["Hood"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "police",
+      "description": "Police cruiser with light bar",
+      "asset_id": "rbxassetid://8512102954",
+      "asset_source": "insert_service",
+      "default_sub_model": "Police Car",
+      "variants": {},
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary", "trim", "accent"],
+        "behaviors": ["drivable", "headlights_on", "horn_enabled"],
+        "decal_anchors": ["Hood", "DriverDoor", "PassengerDoor"]
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    },
+    {
+      "id": "simple",
+      "description": "Plain blocky car, minimal detail. Use when SIMPLE/PLAIN/BASIC is requested",
+      "asset_id": "rbxassetid://6983234835",
+      "asset_source": "insert_service",
+      "default_sub_model": "RedCar",
+      "variants": {
+        "red": "RedCar",
+        "blue": "BlueCar",
+        "green": "GreenCar",
+        "convertible": "RedCabrio"
+      },
+      "scale_bounds": [0.7, 1.5],
+      "supported_customizations": {
+        "colors": ["primary"],
+        "behaviors": ["drivable"],
+        "decal_anchors": []
+      },
+      "recolor_buckets_via_tags": false,
+      "deprecated": false
+    }
+  ]
+}

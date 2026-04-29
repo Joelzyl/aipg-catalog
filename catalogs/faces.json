@@ -1,0 +1,95 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "smile",
+      "description": "Classic Roblox smile (default cheerful expression).",
+      "mood": "happy",
+      "asset_id": "rbxassetid://18441526324",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Smile\" (id 405105). Head asset: Smile - Dynamic Head."
+    },
+    {
+      "id": "angry",
+      "description": "Angry / scowling face.",
+      "mood": "angry",
+      "asset_id": "rbxassetid://121684031448589",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Angry\" (id 162313755742664). Head asset: Angry - Dynamic Head."
+    },
+    {
+      "id": "cool",
+      "description": "Cool / smirking face with sunglasses-vibe.",
+      "mood": "cool",
+      "asset_id": "rbxassetid://112792679611504",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Cool\" (id 147638190668411). Head asset: Cool - Dynamic Head."
+    },
+    {
+      "id": "sleepy",
+      "description": "Sleepy / half-closed eyes face.",
+      "mood": "tired",
+      "asset_id": "rbxassetid://15027562892",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Sleepy\" (id 47771). Head asset: Sleepy - Dynamic Head."
+    },
+    {
+      "id": "focused",
+      "description": "Focused / determined face.",
+      "mood": "neutral",
+      "asset_id": "rbxassetid://132784745933981",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Laser-Focused\" (id 135293670311910). Head asset: Laser-Focused - Dynamic Head."
+    },
+    {
+      "id": "sad",
+      "description": "Sad / downturned mouth face.",
+      "mood": "sad",
+      "asset_id": "rbxassetid://136839158973805",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"sad\" (id 224947933674725). Head asset: sad - Dynamic Head."
+    },
+    {
+      "id": "surprised",
+      "description": "Surprised / wide-eyed face.",
+      "mood": "surprised",
+      "asset_id": "rbxassetid://87040933207818",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Surprised\" (id 207505733318266). Head asset: Surprised - Dynamic Head."
+    },
+    {
+      "id": "blank",
+      "description": "Blank face (no decal — just skin).",
+      "mood": "neutral",
+      "asset_id": "rbxassetid://110699737058303",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Blank Empty Face\" (id 1271597). Head asset: Blank Empty Face - Dynamic Head."
+    },
+    {
+      "id": "wink",
+      "description": "Winking face.",
+      "mood": "happy",
+      "asset_id": "rbxassetid://87007283193301",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Wink\" (id 595700). Head asset: Wink - Dynamic Head."
+    },
+    {
+      "id": "serious",
+      "description": "Serious / stoic neutral face.",
+      "mood": "neutral",
+      "asset_id": "rbxassetid://105574382090947",
+      "asset_source": "dynamic_head",
+      "deprecated": false,
+      "license_note": "Dynamic Head bundle \"Serious\" (id 69367173797011). Head asset: Serious - Dynamic Head."
+    }
+  ]
+}

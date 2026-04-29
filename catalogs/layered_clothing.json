@@ -1,0 +1,115 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "hoodie_basic",
+      "description": "Casual hoodie. Pairs over a t-shirt or under a jacket.",
+      "category": "jacket",
+      "accessory_type": "Sweater",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 3,
+      "default_puffiness": 0.4,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "bomber_jacket",
+      "description": "Aviator-style bomber. Order=4 layers cleanly over shirts.",
+      "category": "jacket",
+      "accessory_type": "Jacket",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 4,
+      "default_puffiness": 0.5,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "denim_jacket",
+      "description": "Classic blue denim jacket.",
+      "category": "jacket",
+      "accessory_type": "Jacket",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 4,
+      "default_puffiness": 0.3,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "formal_blazer",
+      "description": "Single-breasted formal blazer.",
+      "category": "jacket",
+      "accessory_type": "Jacket",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 4,
+      "default_puffiness": 0.2,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "tshirt_white",
+      "description": "Plain white short-sleeve tee.",
+      "category": "tshirt",
+      "accessory_type": "TShirt",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 1,
+      "default_puffiness": 0,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "tshirt_black",
+      "description": "Plain black short-sleeve tee.",
+      "category": "tshirt",
+      "accessory_type": "TShirt",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 1,
+      "default_puffiness": 0,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "jeans_blue",
+      "description": "Slim-fit blue jeans.",
+      "category": "pants",
+      "accessory_type": "Pants",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 1,
+      "default_puffiness": 0.2,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "jeans_black",
+      "description": "Slim-fit black jeans.",
+      "category": "pants",
+      "accessory_type": "Pants",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 1,
+      "default_puffiness": 0.2,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "shorts_khaki",
+      "description": "Knee-length khaki shorts.",
+      "category": "shorts",
+      "accessory_type": "Shorts",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 1,
+      "default_puffiness": 0.1,
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "sweater_red",
+      "description": "Knit red sweater.",
+      "category": "sweater",
+      "accessory_type": "Sweater",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "asset_service",
+      "default_order": 3,
+      "default_puffiness": 0.5,
+      "license_note": "placeholder_unverified"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "formal_suit",
+      "description": "Formal black suit + dress pants.",
+      "category": "formal",
+      "shirt_asset_id": "rbxassetid://12634919696",
+      "pants_asset_id": "rbxassetid://17158612221",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "casual_tshirt",
+      "description": "Plain t-shirt + jeans.",
+      "category": "casual",
+      "shirt_asset_id": "rbxassetid://139745847481055",
+      "pants_asset_id": "rbxassetid://136551932501539",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "scifi_armor",
+      "description": "Sci-fi space-suit armor (plate top + leg armor).",
+      "category": "scifi",
+      "shirt_asset_id": "rbxassetid://15372890247",
+      "pants_asset_id": "rbxassetid://103304749325554",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "fantasy_robe",
+      "description": "Wizard / cleric robe (full-length).",
+      "category": "fantasy",
+      "shirt_asset_id": "rbxassetid://13398034968",
+      "pants_asset_id": "rbxassetid://122263492676815",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "military",
+      "description": "Camouflage military uniform.",
+      "category": "military",
+      "shirt_asset_id": "rbxassetid://15017728674",
+      "pants_asset_id": "rbxassetid://15017714176",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "beach",
+      "description": "Beach outfit (Hawaiian shirt + shorts).",
+      "category": "casual",
+      "shirt_asset_id": "rbxassetid://138305545830951",
+      "pants_asset_id": "rbxassetid://17398111480",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "sportswear",
+      "description": "Athletic top + track pants.",
+      "category": "casual",
+      "shirt_asset_id": "rbxassetid://11899217979",
+      "pants_asset_id": "rbxassetid://97474919130555",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    },
+    {
+      "id": "lab_coat",
+      "description": "Scientist lab coat over scrubs.",
+      "category": "formal",
+      "shirt_asset_id": "rbxassetid://100822261822069",
+      "pants_asset_id": "rbxassetid://104340881716071",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Auto-seeded shirt + pants from Roblox avatar catalog. Verify per-item licensing before launch."
+    }
+  ]
+}

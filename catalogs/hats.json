@@ -1,0 +1,95 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "baseball_cap",
+      "description": "Plain baseball cap.",
+      "category": "casual",
+      "asset_id": "rbxassetid://10967701637",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — WhoseTrade (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "top_hat",
+      "description": "Tall black formal top hat.",
+      "category": "formal",
+      "asset_id": "rbxassetid://102385989362115",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — qliz (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "party_hat",
+      "description": "Pointed birthday party hat.",
+      "category": "novelty",
+      "asset_id": "rbxassetid://12860031776",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — The Axolotl Sun (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "wizard",
+      "description": "Wizard / mage pointed hat.",
+      "category": "fantasy",
+      "asset_id": "rbxassetid://15055135074",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Avatar catalog — The Fun Games Creator, free. Verify before launch."
+    },
+    {
+      "id": "crown",
+      "description": "Royal crown.",
+      "category": "fantasy",
+      "asset_id": "rbxassetid://14943768260",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Lame Games LLC, free. Auto-seeded."
+    },
+    {
+      "id": "beanie",
+      "description": "Knit winter beanie.",
+      "category": "casual",
+      "asset_id": "rbxassetid://12894428975",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Eternos Digital (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "fedora",
+      "description": "Classic fedora hat.",
+      "category": "formal",
+      "asset_id": "rbxassetid://10554380131",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Eternos Digital (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "propeller_hat",
+      "description": "Propeller-topped beanie.",
+      "category": "novelty",
+      "asset_id": "rbxassetid://119611664523413",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Tycoon Company (verified), free. Auto-seeded."
+    },
+    {
+      "id": "straw_hat",
+      "description": "Wide-brim straw hat.",
+      "category": "casual",
+      "asset_id": "rbxassetid://118775334421876",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Xenonic_778 (verified), 90R$. Auto-seeded."
+    },
+    {
+      "id": "pirate_hat",
+      "description": "Tricorn pirate hat.",
+      "category": "fantasy",
+      "asset_id": "rbxassetid://14941437921",
+      "asset_source": "insert_service",
+      "deprecated": false,
+      "license_note": "Asset — Our UGC Games (verified), free. Auto-seeded."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "stripe_red",
+      "description": "Red racing stripe.",
+      "category": "racing_stripe",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "stripe_blue",
+      "description": "Blue racing stripe.",
+      "category": "racing_stripe",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "stripe_yellow",
+      "description": "Yellow racing stripe.",
+      "category": "racing_stripe",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "checkered_flag",
+      "description": "Checkered flag pattern.",
+      "category": "racing_stripe",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "TailGate"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "flames",
+      "description": "Flame pattern.",
+      "category": "racing_stripe",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "logo_star",
+      "description": "Star logo.",
+      "category": "logo",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "logo_circle",
+      "description": "Circular abstract logo.",
+      "category": "logo",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "logo_shield",
+      "description": "Heraldic shield logo.",
+      "category": "logo",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "license_blank",
+      "description": "Blank license plate (USA-style).",
+      "category": "license_plate",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["FrontLicense", "BackPlate"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "license_taxi",
+      "description": "Taxi license plate.",
+      "category": "license_plate",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["FrontLicense", "BackPlate"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "license_police",
+      "description": "Police license plate.",
+      "category": "license_plate",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["FrontLicense", "BackPlate"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "number_8",
+      "description": "Race number 8 (large).",
+      "category": "race_number",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["DriverDoor", "PassengerDoor", "Hood"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "number_42",
+      "description": "Race number 42 (large).",
+      "category": "race_number",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["DriverDoor", "PassengerDoor", "Hood"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "skull",
+      "description": "Skull pattern.",
+      "category": "logo",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "lightning_bolt",
+      "description": "Lightning bolt pattern.",
+      "category": "logo",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "camo_green",
+      "description": "Green military camouflage pattern.",
+      "category": "pattern",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "camo_desert",
+      "description": "Desert sand camouflage pattern.",
+      "category": "pattern",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "warning_caution",
+      "description": "Yellow caution warning sign.",
+      "category": "warning",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["BackPanel", "Hood"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "rust",
+      "description": "Rust/aging texture overlay.",
+      "category": "pattern",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["Hood", "DriverDoor", "PassengerDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    },
+    {
+      "id": "graffiti_tag",
+      "description": "Graffiti street tag pattern.",
+      "category": "pattern",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "decal",
+      "recommended_anchors": ["DriverDoor", "PassengerDoor", "BackPanel"],
+      "deprecated": false,
+      "license_note": "PLACEHOLDER - replace with verified Roblox-published decal ID"
+    }
+  ]
+}

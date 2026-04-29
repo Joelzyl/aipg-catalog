@@ -1,0 +1,85 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "wave",
+      "description": "Friendly hand wave. Common greeting emote.",
+      "name": "Wave",
+      "asset_id": "rbxassetid://3360689775",
+      "asset_source": "insert_service",
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "salute",
+      "description": "Military-style salute.",
+      "name": "Salute",
+      "asset_id": "rbxassetid://3360692915",
+      "asset_source": "insert_service",
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "cheer",
+      "description": "Two-arm cheer with a hop.",
+      "name": "Cheer",
+      "asset_id": "rbxassetid://3360686498",
+      "asset_source": "insert_service",
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "dance",
+      "description": "Standard dance loop.",
+      "name": "Dance",
+      "asset_id": "rbxassetid://3189800662",
+      "asset_source": "insert_service",
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "laugh",
+      "description": "Hearty laugh animation.",
+      "name": "Laugh",
+      "asset_id": "rbxassetid://3360687989",
+      "asset_source": "insert_service",
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "agree",
+      "description": "Nodding agreement.",
+      "name": "Agree",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "insert_service",
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "disagree",
+      "description": "Head shake disagreement.",
+      "name": "Disagree",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "insert_service",
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "shrug",
+      "description": "Shoulder shrug.",
+      "name": "Shrug",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "insert_service",
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "point",
+      "description": "Pointing forward.",
+      "name": "Point",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "insert_service",
+      "license_note": "placeholder_unverified"
+    },
+    {
+      "id": "applaud",
+      "description": "Slow applause clap.",
+      "name": "Applaud",
+      "asset_id": "rbxassetid://0",
+      "asset_source": "insert_service",
+      "license_note": "placeholder_unverified"
+    }
+  ]
+}

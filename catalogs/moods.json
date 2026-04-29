@@ -1,0 +1,85 @@
+{
+  "catalog_version": 1,
+  "items": [
+    {
+      "id": "neutral",
+      "description": "Neutral resting expression — the default mood Dynamic Heads ship with.",
+      "mood_animation_asset_id": "rbxassetid://10921259953",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "happy",
+      "description": "Cheerful, smiling expression. Pairs with most Dynamic Heads.",
+      "mood_animation_asset_id": "rbxassetid://10921261056",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "sad",
+      "description": "Sad / disappointed expression with downturned mouth.",
+      "mood_animation_asset_id": "rbxassetid://10921262420",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "angry",
+      "description": "Furious expression with furrowed brow + clenched mouth.",
+      "mood_animation_asset_id": "rbxassetid://10921263640",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "surprised",
+      "description": "Wide-eyed surprised / shocked expression.",
+      "mood_animation_asset_id": "rbxassetid://10921264727",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "tired",
+      "description": "Exhausted / sleepy expression with half-lidded eyes.",
+      "mood_animation_asset_id": "rbxassetid://10921266119",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "cool",
+      "description": "Confident / smug expression — slight smirk.",
+      "mood_animation_asset_id": "rbxassetid://10921267451",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "scared",
+      "description": "Fearful expression with wide eyes + open mouth.",
+      "mood_animation_asset_id": "rbxassetid://10921268737",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "smug",
+      "description": "Self-satisfied raised-eyebrow grin.",
+      "mood_animation_asset_id": "rbxassetid://10921271179",
+      "static": false,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    },
+    {
+      "id": "frozen_smile",
+      "description": "Static frozen smile — useful for shopkeepers / mannequins. Pinned to a single frame.",
+      "mood_animation_asset_id": "rbxassetid://10921261056",
+      "static": true,
+      "compatible_heads": ["*"],
+      "license_note": "roblox_owned"
+    }
+  ]
+}
