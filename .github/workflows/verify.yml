@@ -1,0 +1,24 @@
+name: verify-manifest
+
+# Runs the public verifier on every push and PR. The plugin's verifier
+# follows the same byte-level contract; failures here would mean a
+# manifest is on `main` that the plugin would reject.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Verify manifest signature + per-script SHA
+        run: node scripts/verify-manifest.mjs

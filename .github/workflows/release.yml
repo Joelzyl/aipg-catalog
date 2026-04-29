@@ -1,0 +1,40 @@
+name: release
+
+# Triggered by pushing a `v*` tag. Verifies the manifest at the tagged
+# commit and attaches manifest.json + manifest.sig + manifest.pubkey
+# to the GitHub Release as downloadable artifacts so consumers can
+# pull them by tag without cloning the repo.
+#
+# Note: signing happens upstream (the AIPG monorepo's
+# scripts/sync-aipg-catalog.mjs runs on a developer's machine with
+# CATALOG_SIGNING_KEY_PRIVATE in their .env, then pushes the
+# regenerated manifest here). This workflow does NOT re-sign — that
+# would require holding the production private key in GitHub
+# secrets, which expands the trust boundary unnecessarily.
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Verify manifest at tagged commit
+        run: node scripts/verify-manifest.mjs
+      - name: Create GitHub Release with manifest artifacts
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            manifest.json
+            manifest.sig
+            manifest.pubkey
+            capability_scripts.json
+          generate_release_notes: true
